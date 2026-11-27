@@ -56,7 +56,7 @@ In separate stress sets, RowProbe located 39/48 weaker pairs and 46/48 regular-s
 
 ## Readiness
 
-Simulation and host-side estimator tests are complete. The wet bench is unassembled, and actuator, calibration and blinded wet results are pending. TRL 4 requires recorded laboratory validation of the integrated components. [NASA TRL definitions](https://esto.nasa.gov/trl/)
+The simulation outputs reproduced byte for byte from a clean repository clone. Eight Python tests passed, and PlatformIO cross-compiled and linked the firmware for `esp32dev` using `espressif32@6.12.0`. The wet bench is unassembled, and actuator, calibration and blinded wet results are pending. TRL 4 requires recorded laboratory validation of the integrated components. [NASA TRL definitions](https://esto.nasa.gov/trl/)
 
 ## Sources
 
