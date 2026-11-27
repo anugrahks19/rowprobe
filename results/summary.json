@@ -1,0 +1,66 @@
+{
+  "engine": "OWA EPANET 2.2",
+  "seed": 26401,
+  "trials": 288,
+  "per_case": 48,
+  "probe_seconds": 25,
+  "methods": {
+    "passive": {
+      "exact": 144,
+      "masked_exact": 0,
+      "masked_detected": 0,
+      "healthy_false_flags": 0,
+      "abstentions": 0,
+      "mean_seconds": 25.0,
+      "mean_liters": 0.423,
+      "masked_seconds": 25.0,
+      "masked_liters": 0.447,
+      "by_case": {
+        "healthy": 48,
+        "single_excess": 0,
+        "single_deficit": 0,
+        "filter_restriction": 48,
+        "low_supply": 48,
+        "masked": 0
+      }
+    },
+    "sequential": {
+      "exact": 288,
+      "masked_exact": 48,
+      "masked_detected": 48,
+      "healthy_false_flags": 0,
+      "abstentions": 0,
+      "mean_seconds": 91.67,
+      "mean_liters": 0.726,
+      "masked_seconds": 125.0,
+      "masked_liters": 0.9,
+      "by_case": {
+        "healthy": 48,
+        "single_excess": 48,
+        "single_deficit": 48,
+        "filter_restriction": 48,
+        "low_supply": 48,
+        "masked": 48
+      }
+    },
+    "adaptive": {
+      "exact": 288,
+      "masked_exact": 48,
+      "masked_detected": 48,
+      "healthy_false_flags": 0,
+      "abstentions": 0,
+      "mean_seconds": 62.07,
+      "mean_liters": 0.765,
+      "masked_seconds": 92.19,
+      "masked_liters": 1.075,
+      "by_case": {
+        "healthy": 48,
+        "single_excess": 48,
+        "single_deficit": 48,
+        "filter_restriction": 48,
+        "low_supply": 48,
+        "masked": 48
+      }
+    }
+  }
+}

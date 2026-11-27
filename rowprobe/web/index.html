@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>RowProbe simulation lab</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="page-header"><div><p>GitGoing · IoT in Agriculture</p><h1>RowProbe</h1></div><p class="tag">EPANET 2.2 simulation lab</p></header>
+  <main>
+    <form id="controls">
+      <label>Fault scenario
+        <select name="case">
+          <option value="masked">Masked leak + blockage</option><option value="healthy">Healthy</option>
+          <option value="single_excess">Single leak</option><option value="single_deficit">Single blockage</option>
+          <option value="filter_restriction">Shared filter restriction</option><option value="low_supply">Low supply pressure</option>
+        </select>
+      </label>
+      <label>Leak row<select name="leak"><option>A</option><option>B</option><option>C</option><option>D</option></select></label>
+      <label>Blocked row<select name="deficit"><option>A</option><option>B</option><option selected>C</option><option>D</option></select></label>
+      <label>Noise seed<input type="number" name="seed" value="149" min="0" max="2147483647" required></label>
+      <button id="run" type="submit">Run simulation</button>
+    </form>
+    <p id="run-status" role="status"></p>
+    <div id="results" hidden>
+      <section class="grid">
+        <section class="panel manifold" aria-labelledby="state-title">
+          <div class="panel-top"><div><p class="eyebrow">Current valve test</p><h2 id="state-title">Shared header</h2></div><p class="counter" id="counter"></p></div>
+          <div class="readout">
+            <div><strong id="flow"></strong><span> flow · L/h</span></div>
+            <div><strong id="head"></strong><span> downstream · m of water</span></div>
+          </div>
+          <div id="branches"></div>
+          <div class="step-controls"><button type="button" id="previous" class="secondary">Previous test</button><button type="button" id="next">Next test</button></div>
+        </section>
+        <section class="panel trace" aria-labelledby="trace-title">
+          <p class="eyebrow">Controller trace</p><h2 id="trace-title">From readings to diagnosis</h2>
+          <p id="explanation"></p>
+          <ol id="steps"></ol>
+        </section>
+      </section>
+      <section id="outcomes" class="outcomes"></section>
+    </div>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

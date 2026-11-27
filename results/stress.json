@@ -1,0 +1,30 @@
+{
+  "seed": 26401,
+  "trials_per_group": 48,
+  "groups": {
+    "weak_pair": {
+      "sequential": {
+        "exact": 20,
+        "healthy_call": 11,
+        "abstentions": 0
+      },
+      "adaptive": {
+        "exact": 39,
+        "healthy_call": 8,
+        "abstentions": 0
+      }
+    },
+    "noisy_pair": {
+      "sequential": {
+        "exact": 47,
+        "healthy_call": 0,
+        "abstentions": 0
+      },
+      "adaptive": {
+        "exact": 46,
+        "healthy_call": 0,
+        "abstentions": 0
+      }
+    }
+  }
+}

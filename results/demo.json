@@ -1,0 +1,416 @@
+{
+  "engine": "OWA EPANET 2.2",
+  "source": "simulation",
+  "scenario": "masked",
+  "seed": 149,
+  "truth": [
+    1,
+    0,
+    -1,
+    0
+  ],
+  "healthy_all_open_lph": 63.48166633841627,
+  "healthy_rows_lph": [
+    15.87085127827232,
+    15.870271684795455,
+    15.870561478308797,
+    15.869981897072849
+  ],
+  "calibration": {
+    "flow_lph": [
+      15.99846853300428,
+      15.997892314954882,
+      15.998180421111234,
+      15.997604214767938
+    ],
+    "clean_filter_k": 6.394793141177277e-05,
+    "sigma_lph": 0.8
+  },
+  "results": {
+    "passive": {
+      "method": "passive",
+      "status": "healthy",
+      "signs": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "steps": [
+        {
+          "reading": {
+            "mask": 15,
+            "flow_lph": 63.3357906383578,
+            "upstream_m": 10.099520457580264,
+            "downstream_m": 9.834614594727876,
+            "seconds": 25,
+            "liters": 0.44084529528753613
+          },
+          "expected_lph": 63.46077093835911,
+          "residual_lph": -0.12602679453841148,
+          "confidence": null,
+          "candidate": null,
+          "information_bits": null,
+          "simulated_row_flows_lph": [
+            23.80556723810307,
+            15.870271314091335,
+            7.935902442897456,
+            15.869981526475257
+          ]
+        }
+      ],
+      "seconds": 25,
+      "liters": 0.44084529528753613
+    },
+    "sequential": {
+      "method": "sequential",
+      "status": "branch_fault",
+      "signs": [
+        1,
+        0,
+        -1,
+        0
+      ],
+      "steps": [
+        {
+          "reading": {
+            "mask": 15,
+            "flow_lph": 63.3357906383578,
+            "upstream_m": 10.099520457580264,
+            "downstream_m": 9.834614594727876,
+            "seconds": 25,
+            "liters": 0.44084529528753613
+          },
+          "expected_lph": 63.46077093835911,
+          "residual_lph": -0.12602679453841148,
+          "confidence": null,
+          "candidate": null,
+          "information_bits": null,
+          "simulated_row_flows_lph": [
+            23.80556723810307,
+            15.870271314091335,
+            7.935902442897456,
+            15.869981526475257
+          ]
+        },
+        {
+          "reading": {
+            "mask": 1,
+            "flow_lph": 23.847770198680134,
+            "upstream_m": 10.082302322233504,
+            "downstream_m": 10.054724924026198,
+            "seconds": 25,
+            "liters": 0.16716396513508525
+          },
+          "expected_lph": 16.042184554458473,
+          "residual_lph": 7.784314903424052,
+          "confidence": null,
+          "candidate": null,
+          "information_bits": null,
+          "simulated_row_flows_lph": [
+            24.071610979409606,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "reading": {
+            "mask": 2,
+            "flow_lph": 16.3332552571944,
+            "upstream_m": 10.120905199241019,
+            "downstream_m": 10.08466311670072,
+            "seconds": 25,
+            "liters": 0.11155671958133342
+          },
+          "expected_lph": 16.06547115175429,
+          "residual_lph": 0.2666576810615098,
+          "confidence": null,
+          "candidate": null,
+          "information_bits": null,
+          "simulated_row_flows_lph": [
+            0.0,
+            16.064167619720585,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "reading": {
+            "mask": 4,
+            "flow_lph": 8.036818255372998,
+            "upstream_m": 10.065263292481808,
+            "downstream_m": 10.105243984743522,
+            "seconds": 25,
+            "liters": 0.05581850325586948
+          },
+          "expected_lph": 16.082145691155795,
+          "residual_lph": -8.003322587442572,
+          "confidence": null,
+          "candidate": null,
+          "information_bits": null,
+          "simulated_row_flows_lph": [
+            0.0,
+            0.0,
+            8.037864469048179,
+            0.0
+          ]
+        },
+        {
+          "reading": {
+            "mask": 8,
+            "flow_lph": 15.32474092598704,
+            "upstream_m": 10.078453218411639,
+            "downstream_m": 10.095757607338395,
+            "seconds": 25,
+            "liters": 0.11155471049183739
+          },
+          "expected_lph": 16.074016339679073,
+          "residual_lph": -0.7457135331206803,
+          "confidence": null,
+          "candidate": null,
+          "information_bits": null,
+          "simulated_row_flows_lph": [
+            0.0,
+            0.0,
+            0.0,
+            16.063878311081822
+          ]
+        }
+      ],
+      "seconds": 125,
+      "liters": 0.8869391937516616
+    },
+    "adaptive": {
+      "method": "adaptive",
+      "status": "branch_fault",
+      "signs": [
+        1,
+        0,
+        -1,
+        0
+      ],
+      "steps": [
+        {
+          "reading": {
+            "mask": 15,
+            "flow_lph": 63.3357906383578,
+            "upstream_m": 10.099520457580264,
+            "downstream_m": 9.834614594727876,
+            "seconds": 25,
+            "liters": 0.44084529528753613
+          },
+          "expected_lph": 63.46077093835911,
+          "residual_lph": -0.12602679453841148,
+          "confidence": 0.9633524889644323,
+          "candidate": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "information_bits": null,
+          "simulated_row_flows_lph": [
+            23.80556723810307,
+            15.870271314091335,
+            7.935902442897456,
+            15.869981526475257
+          ]
+        },
+        {
+          "reading": {
+            "mask": 3,
+            "flow_lph": 40.57333535957078,
+            "upstream_m": 10.107824016721063,
+            "downstream_m": 9.98764147796988,
+            "seconds": 25,
+            "liters": 0.27769764698644905
+          },
+          "expected_lph": 31.97658334903251,
+          "residual_lph": 8.60206909685126,
+          "confidence": 0.24999999999967057,
+          "candidate": [
+            0,
+            1,
+            -1,
+            0
+          ],
+          "information_bits": 0.2373563062333255,
+          "simulated_row_flows_lph": [
+            23.993140070254917,
+            15.995321095879268,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "reading": {
+            "mask": 5,
+            "flow_lph": 32.70307561690219,
+            "upstream_m": 10.058943954982851,
+            "downstream_m": 9.981841976301682,
+            "seconds": 25,
+            "liters": 0.22257110123643506
+          },
+          "expected_lph": 31.967585959458603,
+          "residual_lph": 0.7361583201324606,
+          "confidence": 0.5193322204383175,
+          "candidate": [
+            0,
+            1,
+            0,
+            -1
+          ],
+          "information_bits": 1.8683330420186541,
+          "simulated_row_flows_lph": [
+            24.037143000850183,
+            0.0,
+            8.013095577044847,
+            0.0
+          ]
+        },
+        {
+          "reading": {
+            "mask": 9,
+            "flow_lph": 39.548019942717644,
+            "upstream_m": 10.137947646234261,
+            "downstream_m": 9.984398983878199,
+            "seconds": 25,
+            "liters": 0.27769565500248794
+          },
+          "expected_lph": 31.97110444335947,
+          "residual_lph": 7.582832802998183,
+          "confidence": 1.0,
+          "candidate": [
+            1,
+            0,
+            -1,
+            0
+          ],
+          "information_bits": 1.5842932665963012,
+          "simulated_row_flows_lph": [
+            23.993141835565297,
+            0.0,
+            0.0,
+            15.995032484922072
+          ]
+        }
+      ],
+      "seconds": 100,
+      "liters": 1.2188096985129082
+    }
+  },
+  "repair_cycles": [
+    {
+      "phase": "before_repair",
+      "row": 0,
+      "verified": false,
+      "checks": [
+        {
+          "reading": {
+            "mask": 1,
+            "flow_lph": 23.84055676773885,
+            "upstream_m": 10.097260030557393,
+            "downstream_m": 10.069771560351032,
+            "seconds": 25,
+            "liters": 0.16716396513508525
+          },
+          "expected_lph": 16.054183424696024,
+          "residual_lph": 7.759351293026144,
+          "confidence": null,
+          "candidate": null,
+          "information_bits": null
+        },
+        {
+          "reading": {
+            "mask": 1,
+            "flow_lph": 24.971844159170338,
+            "upstream_m": 10.10649318220716,
+            "downstream_m": 10.075735635748735,
+            "seconds": 25,
+            "liters": 0.16716396513508525
+          },
+          "expected_lph": 16.05893696784609,
+          "residual_lph": 8.87934646754603,
+          "confidence": null,
+          "candidate": null,
+          "information_bits": null
+        }
+      ]
+    },
+    {
+      "phase": "after_repair",
+      "row": 0,
+      "verified": true,
+      "checks": [
+        {
+          "reading": {
+            "mask": 1,
+            "flow_lph": 15.991701785571959,
+            "upstream_m": 10.082763091285274,
+            "downstream_m": 10.107956138335975,
+            "seconds": 25,
+            "liters": 0.11156073787985411
+          },
+          "expected_lph": 16.084593358497067,
+          "residual_lph": -0.09239418574660618,
+          "confidence": null,
+          "candidate": null,
+          "information_bits": null
+        },
+        {
+          "reading": {
+            "mask": 1,
+            "flow_lph": 16.08675327700566,
+            "upstream_m": 10.132946787215309,
+            "downstream_m": 10.079099335037693,
+            "seconds": 25,
+            "liters": 0.11156073787985411
+          },
+          "expected_lph": 16.06161731443561,
+          "residual_lph": 0.025037136569197926,
+          "confidence": null,
+          "candidate": null,
+          "information_bits": null
+        }
+      ]
+    },
+    {
+      "phase": "after_repair",
+      "row": 2,
+      "verified": true,
+      "checks": [
+        {
+          "reading": {
+            "mask": 4,
+            "flow_lph": 16.673567502718974,
+            "upstream_m": 10.123243059472255,
+            "downstream_m": 10.04488853758591,
+            "seconds": 25,
+            "liters": 0.11155872871201834
+          },
+          "expected_lph": 16.034046962421403,
+          "residual_lph": 0.638089997532477,
+          "confidence": null,
+          "candidate": null,
+          "information_bits": null
+        },
+        {
+          "reading": {
+            "mask": 4,
+            "flow_lph": 16.373267939750345,
+            "upstream_m": 10.113158039017051,
+            "downstream_m": 10.085206662576088,
+            "seconds": 25,
+            "liters": 0.11155872871201834
+          },
+          "expected_lph": 16.066193427436485,
+          "residual_lph": 0.30577457397795804,
+          "confidence": null,
+          "candidate": null,
+          "information_bits": null
+        }
+      ]
+    }
+  ]
+}

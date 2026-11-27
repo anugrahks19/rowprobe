@@ -1,0 +1,8 @@
+{
+  "instrument": {
+    "mass": {"zero_counts": 0, "reference_counts": 0, "reference_value": 0},
+    "upstream": {"zero_counts": 0, "reference_counts": 0, "reference_value": 0},
+    "downstream": {"zero_counts": 0, "reference_counts": 0, "reference_value": 0},
+    "stop_kpa": 110
+  }
+}
